@@ -1393,3 +1393,8 @@ body.menu-open { overflow: hidden; }
 
 /* Banner headline: a little smaller so the highlights row shows on first load */
 .hero:not(.lp-hero) .hero__title { font-size: clamp(3rem, 4.8vw, 5rem); }
+
+/* Banner: less space above the content on laptop and desktop screens */
+@media (min-width: 1024px) {
+	.hero:not(.lp-hero) { padding-top: clamp(28px, 3vw, 48px); align-items: flex-start; }
+}
