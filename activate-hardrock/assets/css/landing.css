@@ -483,3 +483,13 @@
 			linear-gradient(180deg, rgba(122, 20, 16, 0.9) 0%, rgba(150, 30, 12, 0.9) 100%);
 	}
 }
+
+/* Inner pages: light banner tint only (same idea as the homepage) */
+.abh-inner .lp-hero { background: #1a1a1a; }
+.abh-inner .lp-hero::before { background: rgba(20, 20, 20, 0.2); }
+@media (max-width: 1023px) { .abh-inner .lp-hero::before { background: rgba(20, 20, 20, 0.2); } }
+.abh-inner .lp-hero::after, .abh-inner .lp-hero .hero__glow { display: none; }
+.abh-inner .lp-hero .hero__title, .abh-inner .lp-hero .hero__text, .abh-inner .lp-hero .lp-crumbs, .abh-inner .lp-hero .lp-why {
+	text-shadow: 0 2px 12px rgba(0, 0, 0, 0.6), 0 1px 3px rgba(0, 0, 0, 0.5);
+}
+.abh-inner .lp-hero .lp-why { background: rgba(12, 16, 20, 0.45); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
