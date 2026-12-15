@@ -1450,3 +1450,6 @@ a[data-preview-disabled] { cursor: default; }
 
 /* Homepage banner overlay: 40% dark grey */
 .hero:not(.lp-hero)::before { background: rgba(20, 20, 20, 0.4); }
+
+/* Homepage banner intro paragraph in bold */
+.hero:not(.lp-hero) .hero__text { font-weight: 700; }
