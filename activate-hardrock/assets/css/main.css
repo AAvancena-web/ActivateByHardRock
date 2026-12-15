@@ -1398,3 +1398,6 @@ body.menu-open { overflow: hidden; }
 @media (min-width: 1024px) {
 	.hero:not(.lp-hero) { padding-top: clamp(28px, 3vw, 48px); align-items: flex-start; }
 }
+
+/* Banner: flat dark grey overlay at 15% to help text stand out from the video */
+.hero:not(.lp-hero)::before { content: ""; background: rgba(20, 20, 20, 0.15); }
