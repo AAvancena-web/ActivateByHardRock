@@ -10,7 +10,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 /**
- * Real Activate by Hardrock imagery, sourced from the existing media library
+ * Real Grip & Grow imagery, sourced from the existing media library
  * (wp-content/media/...). If a file with the same name is placed in
  * assets/images/ it is served from the theme instead.
  *
@@ -20,8 +20,8 @@ if ( ! defined( 'ABSPATH' ) ) {
 function abh_img( $key ) {
 	$map = array(
 		'hero'          => '2020/06/header-climb.jpg',
-		'logo'          => '2020/06/logo.png',
-		'logo-footer'   => '2020/06/Clear-logo.png',
+		'logo'          => 'brand/grip-grow-logo.svg', // served from assets/images/
+		'logo-footer'   => 'brand/grip-grow-logo-stacked.svg', // served from assets/images/
 		'party'         => '2020/06/new-web-2-1.jpg',
 		'caving-duo'    => '2020/06/new-web-4-1.jpg',
 		'climb-tower'   => '2020/06/Untitled-7.jpg',

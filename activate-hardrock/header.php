@@ -12,6 +12,7 @@ $logo = has_custom_logo() ? wp_get_attachment_image_url( get_theme_mod( 'custom_
 	<meta charset="<?php bloginfo( 'charset' ); ?>">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<meta name="theme-color" content="#0d131b">
+	<?php if ( ! has_site_icon() ) : ?><link rel="icon" type="image/svg+xml" href="<?php echo esc_url( ABH_URI . '/assets/images/grip-grow-icon.svg' ); ?>"><?php endif; ?>
 	<?php wp_head(); ?>
 </head>
 <body <?php body_class(); ?>>
@@ -35,7 +36,7 @@ $logo = has_custom_logo() ? wp_get_attachment_image_url( get_theme_mod( 'custom_
 	<div class="scroll-progress" aria-hidden="true"><span data-progress></span></div>
 	<div class="container site-header__inner">
 		<a class="brand" href="<?php echo esc_url( home_url( '/' ) ); ?>" aria-label="<?php echo esc_attr( get_bloginfo( 'name' ) ); ?> home">
-			<img src="<?php echo esc_url( $logo ); ?>" alt="Activate by Hardrock" width="600" height="250">
+			<img src="<?php echo esc_url( $logo ); ?>" alt="Grip &amp; Grow" width="1217" height="143">
 		</a>
 
 		<nav class="nav" aria-label="Primary">
@@ -61,7 +62,7 @@ $logo = has_custom_logo() ? wp_get_attachment_image_url( get_theme_mod( 'custom_
 	<div class="mobile-menu__backdrop" data-menu-close></div>
 	<div class="mobile-menu__panel" role="dialog" aria-modal="true" aria-label="Menu">
 		<div class="mobile-menu__head">
-			<img src="<?php echo esc_url( $logo ); ?>" alt="Activate by Hardrock" width="600" height="250">
+			<img src="<?php echo esc_url( $logo ); ?>" alt="Grip &amp; Grow" width="1217" height="143">
 			<button class="mobile-menu__close" type="button" aria-label="Close menu" data-menu-close><?php echo abh_icon( 'close' ); // phpcs:ignore ?></button>
 		</div>
 		<nav class="mobile-nav" aria-label="Mobile">

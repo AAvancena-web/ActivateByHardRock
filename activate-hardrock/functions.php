@@ -1,6 +1,6 @@
 <?php
 /**
- * Activate by Hardrock theme functions.
+ * Grip &amp; Grow theme functions.
  *
  * @package activate-hardrock
  */
@@ -9,7 +9,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'ABH_VERSION', '1.0.0' );
+define( 'ABH_VERSION', '1.1.0' );
 define( 'ABH_DIR', get_template_directory() );
 define( 'ABH_URI', get_template_directory_uri() );
 
@@ -96,7 +96,7 @@ function abh_schema() {
 	$schema = array(
 		'@context'  => 'https://schema.org',
 		'@type'     => 'AmusementPark',
-		'name'      => 'Activate by Hardrock',
+		'name'      => 'Grip & Grow',
 		'url'       => home_url( '/' ),
 		'image'     => abh_img( 'hero' ),
 		'telephone' => abh_opt( 'phone' ),

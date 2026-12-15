@@ -42,7 +42,7 @@ $dir_url = 'https://www.google.com/maps/dir/?api=1&destination=' . rawurlencode(
 				</ul>
 
 				<div class="map">
-					<iframe title="Map showing Activate by Hardrock in Heatherton" src="<?php echo esc_url( $map_src ); ?>" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+					<iframe title="Map showing Grip &amp; Grow in Heatherton" src="<?php echo esc_url( $map_src ); ?>" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
 					<a class="btn btn--dark btn--sm map__btn" href="<?php echo esc_url( $dir_url ); ?>" target="_blank" rel="noopener"><?php echo abh_icon( 'compass' ); // phpcs:ignore ?><span>Get Directions</span></a>
 				</div>
 			</div>

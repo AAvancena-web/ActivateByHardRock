@@ -1,5 +1,5 @@
 /**
- * Activate by Hardrock: interactions.
+ * Grip & Grow: interactions.
  * Vanilla JS, no dependencies.
  */
 (function () {
@@ -149,7 +149,7 @@
 		btn.addEventListener('click', function () {
 			var iframe = document.createElement('iframe');
 			iframe.src = btn.getAttribute('data-video');
-			iframe.title = 'Activate by Hardrock video';
+			iframe.title = 'Grip & Grow video';
 			iframe.allow = 'autoplay; fullscreen; picture-in-picture';
 			iframe.allowFullscreen = true;
 			btn.parentElement.appendChild(iframe);

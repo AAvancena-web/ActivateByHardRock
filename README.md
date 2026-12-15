@@ -1,11 +1,11 @@
-# Activate by Hardrock: WordPress Homepage Redesign
+# Grip & Grow: WordPress Homepage Redesign
 
 Custom WordPress theme (`activate-hardrock/`) with a global header and footer and a fully redesigned, conversion focused homepage for [activatebyhardrock.com.au](https://www.activatebyhardrock.com.au/).
 
 ## Install
 
 1. Copy the `activate-hardrock` folder into `wp-content/themes/`.
-2. In **Appearance > Themes**, activate **Activate by Hardrock**.
+2. In **Appearance > Themes**, activate **Grip & Grow**.
 3. In **Settings > Reading**, set "Your homepage displays" to **A static page** and choose any page as the Homepage. WordPress then uses `front-page.php`.
 4. (Optional) **Appearance > Menus**: assign menus to **Primary Menu** and **Footer Useful Links**. Until you do, the theme shows a built in menu that mirrors the current site map.
 5. **Appearance > Customize > Activate: Business Details** to edit phone, email, address, hours, booking and waiver URLs, form recipient, social links, or to paste a form plugin shortcode.
@@ -54,7 +54,7 @@ Custom WordPress theme (`activate-hardrock/`) with a global header and footer an
 
 ## Images
 
-All imagery is the real Activate by Hardrock photography from the existing media library (`/media/...`). The map lives in `abh_img()` in `inc/helpers.php`. To self host any image, drop a file with the same name into `activate-hardrock/assets/images/` and the theme uses it automatically.
+All imagery is the real Grip & Grow photography from the existing media library (`/media/...`). The map lives in `abh_img()` in `inc/helpers.php`. To self host any image, drop a file with the same name into `activate-hardrock/assets/images/` and the theme uses it automatically.
 
 ## Forms
 

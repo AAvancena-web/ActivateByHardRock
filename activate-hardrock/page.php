@@ -12,7 +12,7 @@ while ( have_posts() ) :
 	?>
 	<section class="page-hero">
 		<div class="container">
-			<?php abh_eyebrow( is_singular( 'post' ) ? get_the_date() : 'Activate by Hardrock', 'eyebrow--light' ); ?>
+			<?php abh_eyebrow( is_singular( 'post' ) ? get_the_date() : 'Grip & Grow', 'eyebrow--light' ); ?>
 			<h1 class="h2"><?php the_title(); ?></h1>
 		</div>
 	</section>

@@ -73,9 +73,9 @@ $book = abh_opt( 'booking_url' );
 		</div>
 
 		<div class="intro__content reveal" data-delay="1">
-			<?php abh_eyebrow( 'Get Up and Activate' ); ?>
+			<?php abh_eyebrow( 'Get a Grip and Grow' ); ?>
 			<h2 id="intro-title" class="h2">A huge Clip 'n Climb arena built for <em>active fun</em></h2>
-			<p class="lead">Activate by Hardrock is Melbourne's favourite indoor activity spot. Our arena features more than 30 climbing challenges at varying levels of difficulty, so first timers and seasoned climbers alike can push their limits.</p>
+			<p class="lead">Grip &amp; Grow is Melbourne's favourite indoor activity spot. Our arena features more than 30 climbing challenges at varying levels of difficulty, so first timers and seasoned climbers alike can push their limits.</p>
 			<p>Race a friend on the Speedwall, go head to head on Face to Face or tackle the Astroball. Then head underground into our artificial caving system, take the Leap of Faith and finish with the Vertical Drop Slide. Recommended for ages 5 and up.</p>
 
 			<dl class="stats">
@@ -223,10 +223,10 @@ $challenges = array(
 		</div>
 		<div class="feature__media reveal" data-delay="1">
 			<figure class="feature__img">
-				<img src="<?php echo esc_url( abh_img( 'party' ) ); ?>" alt="Kids celebrating a birthday party at Activate by Hardrock" width="980" height="650" loading="lazy" data-parallax="0.06">
+				<img src="<?php echo esc_url( abh_img( 'party' ) ); ?>" alt="Kids celebrating a birthday party at Grip &amp; Grow" width="980" height="650" loading="lazy" data-parallax="0.06">
 			</figure>
 			<figure class="feature__img feature__img--float">
-				<img src="<?php echo esc_url( abh_img( 'party-invites' ) ); ?>" alt="Activate birthday party invitations" loading="lazy">
+				<img src="<?php echo esc_url( abh_img( 'party-invites' ) ); ?>" alt="Grip &amp; Grow birthday party invitations" loading="lazy">
 			</figure>
 			<div class="feature__chip"><?php echo abh_icon( 'cake' ); // phpcs:ignore ?><span><strong>Party ready</strong>function rooms</span></div>
 		</div>
@@ -306,11 +306,11 @@ $groups = array(
 		<div class="video__content reveal">
 			<?php abh_eyebrow( 'See It in Action' ); ?>
 			<h2 id="video-title" class="h2">Feel the energy before you <em>arrive</em></h2>
-			<p class="lead">Take a look inside the arena and see why families, schools and groups keep coming back to Activate.</p>
+			<p class="lead">Take a look inside the arena and see why families, schools and groups keep coming back to Grip &amp; Grow.</p>
 			<a class="btn btn--dark" href="<?php echo esc_url( abh_link( '/gallery/' ) ); ?>"><span>View the Gallery</span><?php echo abh_icon( 'arrow' ); // phpcs:ignore ?></a>
 		</div>
 		<div class="video__frame reveal" data-delay="1">
-			<button class="video__poster" type="button" data-video="https://player.vimeo.com/video/697285507?autoplay=1&title=0&byline=0&portrait=0" aria-label="Play Activate by Hardrock video">
+			<button class="video__poster" type="button" data-video="https://player.vimeo.com/video/697285507?autoplay=1&title=0&byline=0&portrait=0" aria-label="Play Grip &amp; Grow video">
 				<img src="<?php echo esc_url( abh_img( 'caving-duo' ) ); ?>" alt="" loading="lazy">
 				<span class="video__play"><?php echo abh_icon( 'play' ); // phpcs:ignore ?></span>
 			</button>
@@ -368,7 +368,7 @@ $facilities = array(
 				<?php abh_eyebrow( 'Facilities' ); ?>
 				<h2 id="facilities-title" class="h2">Everything you need for a <em>great day out</em></h2>
 			</div>
-			<p class="lead">One venue, all weather, endless fun. Here's what's waiting for you at Activate by Hardrock in Heatherton.</p>
+			<p class="lead">One venue, all weather, endless fun. Here's what's waiting for you at Grip &amp; Grow in Heatherton.</p>
 		</div>
 		<ul class="facility-grid">
 			<?php foreach ( $facilities as $i => $f ) : ?>
@@ -470,7 +470,7 @@ wp_reset_postdata();
 		<div class="cta-band__inner reveal">
 			<img class="cta-band__img" src="<?php echo esc_url( abh_img( 'stalactite' ) ); ?>" alt="" loading="lazy">
 			<div class="cta-band__content">
-				<h2 id="cta-title" class="cta-band__title">Ready to get <span>UP</span> and <span>ACTIVATE?</span></h2>
+				<h2 id="cta-title" class="cta-band__title">Ready to <span>GRIP</span> and <span>GROW?</span></h2>
 				<p>Lock in your climb time online and skip the wait at the door.</p>
 			</div>
 			<div class="cta-band__actions">

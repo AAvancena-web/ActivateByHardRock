@@ -18,7 +18,7 @@ if ( $show_contact ) {
 	<div class="container footer-main">
 		<div class="footer-brand">
 			<a href="<?php echo esc_url( home_url( '/' ) ); ?>" class="footer-brand__logo">
-				<img src="<?php echo esc_url( abh_img( 'logo' ) ); ?>" alt="Activate by Hardrock" width="600" height="250" loading="lazy">
+				<img src="<?php echo esc_url( abh_img( 'logo-footer' ) ); ?>" alt="Grip &amp; Grow" width="827" height="423" loading="lazy">
 			</a>
 			<p>Melbourne's favourite indoor activity spot. Clip 'n Climb, artificial caving, Leap of Faith and the Vertical Drop Slide, all under one air conditioned roof in Heatherton.</p>
 			<?php abh_social_list( 'socials socials--footer' ); ?>
@@ -64,7 +64,7 @@ if ( $show_contact ) {
 	</div>
 </footer>
 
-<a class="float-call" href="<?php echo esc_attr( abh_tel() ); ?>" aria-label="Call Activate by Hardrock now">
+<a class="float-call" href="<?php echo esc_attr( abh_tel() ); ?>" aria-label="Call Grip &amp; Grow now">
 	<span class="float-call__icon"><?php echo abh_icon( 'phone' ); // phpcs:ignore ?></span>
 	<span>Call Now</span>
 </a>

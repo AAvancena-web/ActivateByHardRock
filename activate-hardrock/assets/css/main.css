@@ -1129,3 +1129,174 @@ body.menu-open { overflow: hidden; }
 }
 .hero__glow { background: radial-gradient(circle, rgba(95, 203, 239, 0.12), rgba(95, 203, 239, 0) 65%); }
 .hero__text, .hero__title, .hero__trust li { text-shadow: 0 2px 14px rgba(4, 30, 44, 0.55); }
+
+/* =========================================================================
+   GRIP & GROW BRAND (overrides every theme layer above)
+   Logo orange #fe6635, logo yellow #fbb901, deep orange/red surfaces for
+   white text, near-black ink. Layout is untouched: colours and logo only.
+   ========================================================================= */
+:root {
+	--gg-orange: #fe6635;
+	--gg-orange-deep: #e8461c;
+	--gg-red: #c2310f;
+	--gg-maroon: #7a1410;
+	--gg-yellow: #fbb901;
+	--gg-yellow-soft: #ffd666;
+	--gg-ink: #0c1014;
+	--gg-stripe: linear-gradient(90deg, var(--gg-orange) 0%, var(--gg-orange) 50%, var(--gg-yellow) 50%, var(--gg-yellow) 100%);
+	--gg-surface: linear-gradient(135deg, #e04a1d 0%, var(--gg-red) 100%);
+
+	--ink: var(--gg-ink);
+	--text: #1a1410;
+	--orange: var(--gg-orange);
+	--orange-600: var(--gg-orange-deep);
+	--sky: var(--gg-yellow);
+	--sky-300: var(--gg-yellow-soft);
+	--sky-600: var(--gg-orange-deep);
+	--sun: var(--gg-yellow);
+	--pink: var(--gg-orange);
+	--grape: var(--gg-orange-deep);
+	--lime: var(--gg-yellow);
+	--night: var(--gg-red);
+	--night-2: #d63d17;
+	--night-3: var(--gg-orange-deep);
+	--deep: var(--gg-maroon);
+	--sand: #fff6e2;
+	--sand-2: #ffe9b8;
+	--line: #f5e0b5;
+	--muted-light: #ffe3d6;
+	--r: var(--gg-red); --o: #d63d17; --y: #c97a00; --g: #a8280e; --t: var(--gg-maroon); --b: #d63d17; --i: #a8280e; --v: var(--gg-maroon);
+	--rainbow-deep: var(--gg-surface);
+	--rainbow-bright: var(--gg-stripe);
+	--ocean: var(--gg-red); --ocean-deep: var(--gg-maroon); --ocean-ink: var(--gg-ink);
+	--logo-stripe: var(--gg-stripe);
+}
+::selection { background: var(--gg-yellow); color: var(--gg-ink); }
+:focus-visible { outline-color: var(--gg-orange); }
+
+/* Buttons: orange on light backgrounds, yellow on orange/red backgrounds */
+.btn--primary { --btn-bg: var(--gg-orange); --btn-fg: var(--gg-ink); --btn-bg-hover: #ff8257; }
+.btn--light { --btn-bg-hover: #fff3d6; }
+.btn--dark { --btn-bg: var(--gg-ink); --btn-fg: #fff; --btn-bg-hover: #262b31; }
+.btn--sky { --btn-bg: var(--gg-yellow); --btn-fg: var(--gg-ink); --btn-bg-hover: var(--gg-yellow-soft); }
+.hero .btn--primary, .section--dark .btn--primary, .cta-band .btn--primary, .mobile-menu .btn--primary, .lp-package--featured .btn--primary {
+	--btn-bg: var(--gg-yellow); --btn-fg: var(--gg-ink); --btn-bg-hover: var(--gg-yellow-soft);
+}
+.section--dark .btn--dark, .cta-band .btn--dark { --btn-bg: var(--gg-ink); }
+
+/* Eyebrows */
+.eyebrow { background: rgba(254, 102, 53, 0.1); border-color: rgba(254, 102, 53, 0.28); color: var(--gg-orange-deep); }
+.eyebrow__dot { background: var(--gg-yellow); }
+
+/* Top bar */
+.topbar { background: var(--gg-yellow); color: var(--gg-ink); }
+.topbar .icon { color: var(--gg-red); }
+.topbar a:hover { color: var(--gg-red); }
+
+/* Header: white bar with the horizontal logo, as in the brand mockup */
+.site-header, .site-header.is-scrolled { background: #fff; border-bottom-color: transparent; }
+.site-header.is-scrolled { box-shadow: 0 10px 30px -14px rgba(122, 20, 16, 0.35); }
+.site-header::after { background: var(--gg-stripe); height: 4px; }
+.scroll-progress span { background: var(--gg-ink); }
+.brand img { height: 34px; }
+.site-header.is-scrolled .brand img { height: 30px; }
+@media (max-width: 479px) { .brand img, .site-header.is-scrolled .brand img { height: 24px; } }
+.nav__list > li > a { color: var(--gg-ink); }
+.nav__list > li:hover > a, .nav__list > li:focus-within > a, .nav__list > .current-menu-item > a { color: var(--gg-orange-deep); }
+.nav__list > li > a::before { background: var(--gg-orange); }
+.nav .sub-menu a:hover { color: var(--gg-orange-deep); }
+.header-phone { color: var(--gg-ink); }
+.header-phone__text small { color: #6b5a50; }
+.phone-circle { background: #fff; color: var(--gg-orange-deep); border-color: var(--gg-orange); }
+.header-phone:hover .phone-circle { background: var(--gg-orange); color: #fff; }
+.burger { background: var(--gg-yellow); }
+.burger:hover { background: var(--gg-yellow-soft); }
+
+/* Mobile menu */
+.mobile-menu__panel { background: var(--gg-surface); }
+.mobile-menu__head { background: #fff; border-bottom: 4px solid var(--gg-yellow); }
+.mobile-menu__head img { height: 28px; }
+.mobile-menu__close { background: var(--gg-orange); color: #fff; }
+
+/* Hero: warm orange wash over the video */
+.hero { background: var(--gg-maroon); }
+.hero::before {
+	background:
+		linear-gradient(90deg, rgba(122, 20, 16, 0.88) 0%, rgba(194, 49, 15, 0.72) 40%, rgba(254, 102, 53, 0.3) 75%, rgba(254, 102, 53, 0.12) 100%),
+		linear-gradient(0deg, rgba(122, 20, 16, 0.6) 0%, rgba(122, 20, 16, 0) 35%);
+}
+.hero__glow { background: radial-gradient(circle, rgba(251, 185, 1, 0.28), rgba(251, 185, 1, 0) 65%); }
+.hero__text, .hero__title, .hero__trust li { text-shadow: 0 2px 14px rgba(60, 8, 4, 0.5); }
+.hero__trust .icon { background: rgba(255, 255, 255, 0.16); color: var(--gg-yellow); }
+.hero .text-gradient, .cta-band__title span, .section--dark .h2 em { color: var(--gg-yellow); text-shadow: 0 2px 18px rgba(60, 8, 4, 0.35); }
+.form-card::before { background: linear-gradient(140deg, var(--gg-yellow), rgba(251, 185, 1, 0) 40%, rgba(254, 102, 53, 0) 60%, var(--gg-orange)); }
+.field input:focus, .field select:focus, .field textarea:focus { border-color: var(--gg-orange); box-shadow: 0 0 0 4px rgba(254, 102, 53, 0.18); }
+
+/* Headline accents on light backgrounds */
+.h2 em { background: linear-gradient(100deg, var(--gg-orange-deep) 0%, var(--gg-orange) 55%, #f39200 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+
+/* Colour sections */
+.section--dark, .activities.section--dark, .lp-zz.section--dark {
+	background: radial-gradient(rgba(255, 255, 255, 0.1) 2px, transparent 2.5px) 0 0 / 34px 34px, var(--gg-surface);
+}
+.steps.section--dark { background: linear-gradient(135deg, var(--gg-ink) 0%, #1c2128 100%); }
+.steps::after { background: radial-gradient(ellipse at center, rgba(12, 16, 20, 0.35), rgba(12, 16, 20, 0.92) 75%); }
+.reviews.section--dark { background: radial-gradient(rgba(255, 255, 255, 0.1) 2px, transparent 2.5px) 0 0 / 34px 34px, linear-gradient(135deg, var(--gg-orange-deep) 0%, var(--gg-maroon) 100%); }
+.section--dark::before, .activities::before { background: var(--gg-stripe); }
+.eyebrow--light, .section--dark .eyebrow { background: rgba(255, 255, 255, 0.16); border-color: rgba(255, 255, 255, 0.35); color: #fff; }
+
+/* Ticker */
+.ticker { background: var(--gg-yellow); color: var(--gg-ink); }
+.ticker li::after { background: var(--gg-orange); }
+
+/* Activity photo cards */
+.svc-card { background: var(--gg-red); }
+.svc-card::before { background: linear-gradient(180deg, rgba(122, 20, 16, 0) 25%, rgba(122, 20, 16, 0.55) 55%, rgba(70, 10, 6, 0.95) 100%); }
+.svc-card__tag { background: var(--gg-yellow); color: var(--gg-ink); }
+.svc-card--xl .svc-card__tag { background: #fff; color: var(--gg-orange-deep); }
+.svc-card__more { color: var(--gg-yellow); }
+
+/* Icon accent rotation: orange, yellow, ink, red */
+.group-card:nth-child(4n+1) .group-card__icon, .facility:nth-child(4n+1) .facility__icon { background: var(--gg-orange); color: #fff; }
+.group-card:nth-child(4n+2) .group-card__icon, .facility:nth-child(4n+2) .facility__icon { background: var(--gg-yellow); color: var(--gg-ink); }
+.group-card:nth-child(4n+3) .group-card__icon, .facility:nth-child(4n+3) .facility__icon { background: var(--gg-ink); color: var(--gg-yellow); }
+.group-card:nth-child(4n+4) .group-card__icon, .facility:nth-child(4n+4) .facility__icon { background: var(--gg-red); color: #fff; }
+.step:nth-child(3n+1) .step__icon { background: var(--gg-yellow); color: var(--gg-ink); }
+.step:nth-child(3n+2) .step__icon { background: var(--gg-orange); color: #fff; }
+.step:nth-child(3n+3) .step__icon { background: #fff; color: var(--gg-orange-deep); }
+.step:hover, .review:hover { border-color: var(--gg-yellow); }
+
+/* Facility and stat cards: warm pastels */
+.facility:nth-child(4n+1), .stat:nth-child(1) { background: #fff0e9; border-color: #ffd5c4; }
+.facility:nth-child(4n+2), .stat:nth-child(2) { background: #fff6dc; border-color: #ffe39a; }
+.facility:nth-child(4n+3) { background: #f3f3f1; border-color: #e1e0dc; }
+.facility:nth-child(4n+4), .stat:nth-child(3) { background: #ffece6; border-color: #f8c9b8; }
+.facility::before { background: var(--gg-stripe); }
+.stat:nth-child(1) dt { color: var(--gg-orange-deep); }
+.stat:nth-child(2) dt { color: #b77800; }
+.stat:nth-child(3) dt { color: var(--gg-red); }
+
+/* Badges, avatars, reviews */
+.intro__badge { background: var(--gg-orange); }
+.intro__badge-num, .intro__badge-label { color: #fff; }
+.review__stars { color: var(--gg-yellow); }
+.review__avatar { background: linear-gradient(135deg, var(--gg-yellow), var(--gg-orange)); color: var(--gg-ink); }
+.pass-card__icon { background: var(--gg-yellow); color: var(--gg-ink); }
+.pass-card__cta { background: var(--gg-ink); }
+.to-top { background: var(--gg-orange); color: #fff; }
+
+/* CTA band */
+.cta-band__inner { background: var(--gg-surface); }
+.cta-band__inner::before { background: linear-gradient(90deg, rgba(194, 49, 15, 0.92) 35%, rgba(194, 49, 15, 0.55) 75%, rgba(194, 49, 15, 0.15)); }
+.cta-band__inner::after { background: radial-gradient(circle, rgba(251, 185, 1, 0.45), transparent 65%); }
+
+/* Footer: brand ink with the stacked sticker logo */
+.site-footer { background: var(--gg-ink); color: rgba(255, 255, 255, 0.86); }
+.site-footer::before { background: var(--gg-stripe); }
+.footer-brand__logo img { height: 110px; }
+.footer-col h3 { color: var(--gg-yellow); }
+.footer-contact .icon { color: var(--gg-orange); }
+.site-footer .socials a { background: rgba(255, 255, 255, 0.1); color: #fff; }
+.site-footer .socials a:hover { background: var(--gg-yellow); color: var(--gg-ink); }
+.footer-bottom { border-top-color: rgba(255, 255, 255, 0.15); }
+.float-call { background: var(--gg-orange); }
