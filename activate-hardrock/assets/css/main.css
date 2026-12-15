@@ -1401,3 +1401,18 @@ body.menu-open { overflow: hidden; }
 
 /* Banner: flat dark grey overlay at 15% to help text stand out from the video */
 .hero:not(.lp-hero)::before { content: ""; background: rgba(20, 20, 20, 0.15); }
+
+/* =========================================================================
+   INNER PAGES (e.g. Clip 'n Climb)
+   ========================================================================= */
+@media (min-width: 900px) { .group-grid--3 { grid-template-columns: repeat(3, 1fr); } }
+.group-card__tag {
+	align-self: flex-start; padding: 5px 12px; border-radius: 999px;
+	background: var(--gg-yellow); color: var(--gg-ink);
+	font-size: 0.72rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase;
+}
+@media (max-width: 1023px) { .group-card__tag { align-self: center; } }
+
+/* Preview only: menu items without a page yet are not clickable */
+a[data-preview-disabled] { cursor: default; }
+.lp-hero .hero__form::after { display: none; }
