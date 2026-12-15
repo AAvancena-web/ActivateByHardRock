@@ -1307,16 +1307,8 @@ body.menu-open { overflow: hidden; }
 .hero:not(.lp-hero) .hero__text, .hero:not(.lp-hero) .hero__title, .hero:not(.lp-hero) .hero__trust li { text-shadow: 0 2px 12px rgba(0, 0, 0, 0.6), 0 1px 3px rgba(0, 0, 0, 0.5); }
 
 /* =========================================================================
-   COMPACT HOMEPAGE BANNER: whole banner (text + form) fits one screen
+   COMPACT BANNER FORM (banner text keeps its original size)
    ========================================================================= */
-.hero:not(.lp-hero) { padding-block: clamp(24px, 3vw, 40px) clamp(44px, 4.5vw, 60px); }
-.hero:not(.lp-hero) .eyebrow { margin-bottom: 14px; }
-.hero:not(.lp-hero) .hero__title { font-size: clamp(2.3rem, 4.3vw, 4.3rem); margin-bottom: 14px; }
-.hero:not(.lp-hero) .hero__text { font-size: clamp(0.95rem, 1.05vw, 1.06rem); line-height: 1.6; max-width: 600px; margin-bottom: 22px; }
-.hero:not(.lp-hero) .hero__ctas .btn--lg { min-height: 50px; padding: 12px 24px; font-size: 0.95rem; }
-.hero:not(.lp-hero) .hero__trust { margin-top: 24px; padding-top: 18px; }
-.hero:not(.lp-hero) .hero__trust li { font-size: 0.9rem; gap: 10px; }
-.hero:not(.lp-hero) .hero__trust .icon { width: 34px; height: 34px; padding: 7px; border-radius: 10px; }
 .hero__form .form-card { padding: clamp(20px, 1.8vw, 28px); }
 .hero__form .form-card__head { margin-bottom: 12px; }
 .hero__form .form-card__badge { margin-bottom: 6px; font-size: 0.72rem; }
@@ -1329,9 +1321,6 @@ body.menu-open { overflow: hidden; }
 .hero__form .field textarea { min-height: 0; height: 58px; padding: 8px 14px; font-size: 0.92rem; border-radius: 10px; }
 .hero__form .btn { min-height: 48px; }
 .hero__form .enquiry__fineprint { margin-top: 8px; font-size: 0.76rem; }
-@media (max-width: 767px) {
-	.hero:not(.lp-hero) .hero__title { font-size: clamp(2rem, 9vw, 2.6rem); }
-}
 
 /* Two white sections in a row: don't stack both paddings */
 .section:not(.section--dark):not(.section--sand) + .section:not(.section--dark):not(.section--sand),
@@ -1391,8 +1380,6 @@ body.menu-open { overflow: hidden; }
 }
 /* Short laptop screens: trim a little more so the form still fits */
 @media (min-width: 1024px) and (max-height: 780px) {
-	.hero:not(.lp-hero) { padding-block: 18px 40px; }
-	.hero:not(.lp-hero) .hero__title { font-size: clamp(2.2rem, 3.7vw, 3.6rem); }
 	.hero__form .form-card__head p { display: none; }
 	.hero__form .field input, .hero__form .field select { min-height: 38px; padding: 6px 12px; }
 	.hero__form .field textarea { height: 46px; }

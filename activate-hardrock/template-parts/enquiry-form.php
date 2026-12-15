@@ -40,11 +40,11 @@ $notice = ( isset( $_GET['from'] ) && sanitize_key( wp_unslash( $_GET['from'] ) 
 			<label for="<?php echo esc_attr( $uid ); ?>-phone">Phone</label>
 			<input type="tel" id="<?php echo esc_attr( $uid ); ?>-phone" name="abh_phone" autocomplete="tel" placeholder="04xx xxx xxx">
 		</div>
-		<div class="field field--full">
+		<div class="field <?php echo 'hero' === $variant ? '' : 'field--full'; ?>">
 			<label for="<?php echo esc_attr( $uid ); ?>-email">Email <span aria-hidden="true">*</span></label>
 			<input type="email" id="<?php echo esc_attr( $uid ); ?>-email" name="abh_email" autocomplete="email" placeholder="you@email.com" required>
 		</div>
-		<div class="field <?php echo 'hero' === $variant ? 'field--full' : ''; ?>">
+		<div class="field">
 			<label for="<?php echo esc_attr( $uid ); ?>-type">I'm enquiring about</label>
 			<div class="select">
 				<select id="<?php echo esc_attr( $uid ); ?>-type" name="abh_type">
