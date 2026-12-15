@@ -1385,3 +1385,8 @@ body.menu-open { overflow: hidden; }
 	.hero__form .field textarea { height: 46px; }
 	.hero__form .enquiry__grid { gap: 8px; }
 }
+
+/* Banner: form card top lines up with the "Heatherton, Melbourne" label */
+@media (min-width: 1024px) {
+	.hero:not(.lp-hero) .hero__inner { align-items: start; }
+}
