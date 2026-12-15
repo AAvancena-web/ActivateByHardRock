@@ -1300,3 +1300,8 @@ body.menu-open { overflow: hidden; }
 .site-footer .socials a:hover { background: var(--gg-yellow); color: var(--gg-ink); }
 .footer-bottom { border-top-color: rgba(255, 255, 255, 0.15); }
 .float-call { background: var(--gg-orange); }
+
+/* Homepage banner: no colour overlay on the video (text keeps a soft shadow for legibility) */
+.hero:not(.lp-hero)::before { content: none; }
+.hero:not(.lp-hero) .hero__glow { display: none; }
+.hero:not(.lp-hero) .hero__text, .hero:not(.lp-hero) .hero__title, .hero:not(.lp-hero) .hero__trust li { text-shadow: 0 2px 12px rgba(0, 0, 0, 0.6), 0 1px 3px rgba(0, 0, 0, 0.5); }
