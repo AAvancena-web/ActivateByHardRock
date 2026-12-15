@@ -1416,3 +1416,34 @@ body.menu-open { overflow: hidden; }
 /* Preview only: menu items without a page yet are not clickable */
 a[data-preview-disabled] { cursor: default; }
 .lp-hero .hero__form::after { display: none; }
+
+/* =========================================================================
+   BACK TO TOP: the climber fills with colour (head to toe) as you scroll,
+   and a ring around the button tracks the same progress. --p is 0 to 1, set in main.js.
+   ========================================================================= */
+.to-top {
+	--p: 0;
+	width: 62px; height: 62px;
+	background:
+		radial-gradient(closest-side, var(--gg-yellow) 88%, transparent 89%),
+		conic-gradient(var(--gg-orange) calc(var(--p) * 1turn), rgba(12, 16, 20, 0.18) 0);
+	display: grid; place-items: center;
+}
+.to-top::before, .to-top::after {
+	content: ""; grid-area: 1 / 1; width: 28px; height: 42px;
+	-webkit-mask: url("../images/grip-grow-climber.svg") center / contain no-repeat;
+	mask: url("../images/grip-grow-climber.svg") center / contain no-repeat;
+	transition: transform 0.4s var(--ease);
+}
+.to-top::before { background: rgba(194, 49, 15, 0.22); }
+.to-top::after {
+	background: var(--gg-red);
+	clip-path: inset(0 0 calc((1 - var(--p)) * 100%) 0);
+}
+.to-top:hover {
+	background:
+		radial-gradient(closest-side, var(--gg-orange) 88%, transparent 89%),
+		conic-gradient(var(--gg-yellow) calc(var(--p) * 1turn), rgba(12, 16, 20, 0.18) 0);
+}
+.to-top:hover::before { background: rgba(255, 255, 255, 0.35); transform: translateY(-5px); }
+.to-top:hover::after { background: #fff; transform: translateY(-5px); }

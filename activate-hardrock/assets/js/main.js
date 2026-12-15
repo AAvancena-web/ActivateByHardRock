@@ -21,7 +21,10 @@
 		var max = document.body.scrollHeight - window.innerHeight;
 		if (header) header.classList.toggle('is-scrolled', y > 20);
 		if (progress) progress.style.transform = 'scaleX(' + (max > 0 ? Math.min(y / max, 1) : 0) + ')';
-		if (toTop) toTop.classList.toggle('is-visible', y > 800);
+		if (toTop) {
+			toTop.classList.toggle('is-visible', y > 800);
+			toTop.style.setProperty('--p', max > 0 ? Math.min(y / max, 1).toFixed(4) : 0);
+		}
 		if (!reduceMotion) parallax();
 		ticking = false;
 	}

@@ -17,7 +17,7 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.activatebyhardrock.com.au/"}, {"@type": "ListItem", "position": 2, "name": "Birthday Parties", "item": "https://www.activatebyhardrock.com.au/birthday-parties/"}, {"@type": "ListItem", "position": 3, "name": "Rock Climbing Birthday Party"}]}</script>
 <link rel="icon" type="image/svg+xml" href="activate-hardrock/assets/images/grip-grow-icon.svg">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap">
-<link rel="stylesheet" href="activate-hardrock/assets/css/main.css?v=20261215-gg10">
+<link rel="stylesheet" href="activate-hardrock/assets/css/main.css?v=20261215-gg12">
 <link rel="stylesheet" href="activate-hardrock/assets/css/landing.css?v=20261215-gg1">
 </head>
 <body class="page abh-landing">
@@ -681,7 +681,7 @@
 <button class="to-top" type="button" aria-label="Back to top" data-to-top><svg class="icon icon--arrow " width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
 
 
-<script src="activate-hardrock/assets/js/main.js"></script>
+<script src="activate-hardrock/assets/js/main.js?v=gg12"></script>
 <script>document.querySelectorAll('[data-more]').forEach(function(m){var b=document.querySelector('[aria-controls="'+m.id+'"]');if(!b)return;var l=b.querySelector('[data-more-label]'),t=l.textContent;m.classList.add('is-collapsed');m.setAttribute('aria-hidden','true');b.hidden=false;b.addEventListener('click',function(){var open=b.getAttribute('aria-expanded')!=='true';b.setAttribute('aria-expanded',open);m.classList.toggle('is-collapsed',!open);m.setAttribute('aria-hidden',!open);l.textContent=open?'Show less':t;});});</script>
 <script>document.querySelectorAll('[data-lp-form]').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();var bad=false;f.querySelectorAll('[required]').forEach(function(i){var ok=i.type==='checkbox'?i.checked:!!i.value.trim();var fl=i.closest('.field');if(fl)fl.classList.toggle('is-invalid',!ok);if(!ok)bad=true;});if(bad){var first=f.querySelector('.is-invalid input, .is-invalid select');if(first)first.focus();return;}if(!f.querySelector('.form-notice')){var n=document.createElement('div');n.className='form-notice form-notice--success';n.setAttribute('role','status');n.textContent='Preview only: this form sends enquiries once the theme is installed on WordPress.';f.insertBefore(n,f.firstChild);}});});</script>
 <script>document.querySelectorAll('[data-enquiry]:not([data-lp-form])').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();if(f.querySelector('.is-invalid'))return;var b=f.querySelector('button[type=submit]');b.disabled=false;b.querySelector('span').textContent=f.querySelector('[name=abh_message]').rows>2?'Send Enquiry':'Get My Free Quote';if(!f.querySelector('.form-notice')){var n=document.createElement('div');n.className='form-notice form-notice--success';n.setAttribute('role','status');n.textContent='Preview only: this form sends enquiries once the theme is installed on WordPress.';f.insertBefore(n,f.firstChild);}});});</script>
