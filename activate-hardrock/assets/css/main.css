@@ -1447,3 +1447,6 @@ a[data-preview-disabled] { cursor: default; }
 }
 .to-top:hover::before { background: rgba(255, 255, 255, 0.35); transform: translateY(-5px); }
 .to-top:hover::after { background: #fff; transform: translateY(-5px); }
+
+/* Homepage banner overlay: 40% dark grey */
+.hero:not(.lp-hero)::before { background: rgba(20, 20, 20, 0.4); }
