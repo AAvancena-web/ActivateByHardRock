@@ -1390,3 +1390,6 @@ body.menu-open { overflow: hidden; }
 @media (min-width: 1024px) {
 	.hero:not(.lp-hero) .hero__inner { align-items: start; }
 }
+
+/* Banner headline: a little smaller so the highlights row shows on first load */
+.hero:not(.lp-hero) .hero__title { font-size: clamp(3rem, 4.8vw, 5rem); }
