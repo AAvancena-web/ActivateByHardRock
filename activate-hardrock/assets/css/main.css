@@ -1349,7 +1349,7 @@ body.menu-open { overflow: hidden; }
 	transform-origin: 35% 0;
 	animation: gg-swing 4.5s ease-in-out infinite alternate;
 }
-.hero__form::after { width: 96px; height: 1000px; right: calc(100% - 22px); bottom: calc(100% - 300px); }
+.hero__form::after { width: 92px; height: 1000px; right: calc(100% + 2px); bottom: calc(100% - 300px); }
 .hero:not(.lp-hero)::after { display: none; }
 @media (max-width: 1023px) {
 	.hero__form::after { display: none; }
